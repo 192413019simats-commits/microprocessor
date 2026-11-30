@@ -1,0 +1,20 @@
+ORG 0000H
+
+; 8-bit Addition
+MOV A, #25H
+MOV R0, #15H
+ADD A, R0
+MOV 30H, A
+MOV 31H, PSW
+
+; 8-bit Subtraction
+MOV A, #25H
+MOV R0, #15H
+CLR C
+SUBB A, R0
+MOV 32H, A
+MOV 33H, PSW
+
+HERE: SJMP HERE
+
+END
